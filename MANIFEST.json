@@ -1,0 +1,82 @@
+{
+  "dataset": "bench-northwind-interactive",
+  "exporter_revision": "veris-sandbox@b070ebc37",
+  "exported_at": "2026-12-25T14:55:08Z",
+  "judge_model": "anthropic/claude-sonnet-5-5",
+  "judge_model_source": "default",
+  "judge_base_url": "https://api.anthropic.com",
+  "file_judge_model": "anthropic/claude-sonnet-5-5",
+  "file_judge_model_source": "default",
+  "grader": "file judge: one Claude Code session opens the agent's files and judges every check; reward 1.0 only when every check passes, checks_passed the share that did",
+  "options": {
+    "actor_mode": "user",
+    "archetypes": "none",
+    "allowed_hosts": [
+      "api.anthropic.com"
+    ],
+    "hf_dataset": null,
+    "hf_revision": null,
+    "simulated_user": "harbor",
+    "actor_image": null,
+    "open_web": false,
+    "public_from": true,
+    "solutions_dir": false,
+    "attachments_dir": false,
+    "rehost_verifier_images": null,
+    "judge_model": "anthropic/claude-opus-5-5"
+  },
+  "casting": "none",
+  "casting_seed": null,
+  "tasks": [
+    {
+      "folder": "tasks-user/01-the-2018-budget-for-the-board",
+      "task_id": "01",
+      "difficulty": "hard",
+      "actor_mode": "user",
+      "start_at": "2018-02-12T14:45:00Z",
+      "graders": [
+        "judge"
+      ]
+    },
+    {
+      "folder": "tasks-user/02-the-first-monthly-pack-for-the-investor",
+      "task_id": "02",
+      "difficulty": "medium",
+      "actor_mode": "user",
+      "start_at": "2017-02-15T09:00:00Z",
+      "graders": [
+        "judge"
+      ]
+    },
+    {
+      "folder": "tasks-user/03-late-second-tranche-two-funding-cases",
+      "task_id": "03",
+      "difficulty": "hard",
+      "actor_mode": "user",
+      "start_at": "2017-02-15T09:00:00Z",
+      "graders": [
+        "judge"
+      ]
+    },
+    {
+      "folder": "tasks-user/04-closing-the-investment-completion-file",
+      "task_id": "04",
+      "difficulty": "hard",
+      "actor_mode": "user",
+      "start_at": "2017-02-15T09:00:00Z",
+      "graders": [
+        "judge"
+      ]
+    },
+    {
+      "folder": "tasks-user/05-investor-and-board-fees-reply-accrual-budget",
+      "task_id": "05",
+      "difficulty": "medium",
+      "actor_mode": "user",
+      "start_at": "2017-02-15T09:30:00Z",
+      "graders": [
+        "judge"
+      ]
+    }
+  ]
+}
