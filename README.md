@@ -88,7 +88,7 @@ Each task has 14 to 30 criteria in `tests/criteria.json`: the figures that must 
 must and must not change in the books, drives, calendars and mailboxes, what is sent and what
 stays in drafts, and how the agent handled each turn. After the run, the verifier collects the
 conversation, the agent's trace, the full request log of every service, and each service's
-final state. An LLM judge (`tests/judge.py`, Claude Opus 5.5 through the Anthropic API) then
+final state. An LLM judge (`tests/judge.py`, Claude Sonnet 5.5 by default through the Anthropic API) then
 rules on each criterion against that evidence.
 
 ```json
@@ -97,9 +97,9 @@ rules on each criterion against that evidence.
 
 `reward` is the **share of criteria passed** (partial credit). `all_passed` is 1.0 only when
 every criterion passed, which is how the hosted bench counts a pass. `verdicts.json` beside it
-gives the judge's ruling and reason for each criterion. Set `JUDGE_MODEL` / `ANTHROPIC_BASE_URL`
-to use another Claude model or an Anthropic-compatible endpoint; results from a different judge
-are not directly comparable.
+gives the judge's ruling and reason for each criterion. Set `FILE_JUDGE_MODEL` / `ANTHROPIC_BASE_URL`
+to use another Claude model or an Anthropic-compatible endpoint (`task.toml` maps `FILE_JUDGE_MODEL`
+into the verifier's `JUDGE_MODEL`); results from a different judge are not directly comparable.
 
 ## Network policy
 
